@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="coffee_brown">#FF6F4E37</color>
+    <color name="coffee_dark">#FF3E2723</color>
+    <color name="coffee_caramel">#FFC68B59</color>
+    <color name="coffee_cream">#FFF5E6D3</color>
+    <color name="coffee_latte">#FFE8CFAE</color>
+    <color name="coffee_background">#FFFFF8F1</color>
+    <color name="coffee_soft_text">#FF795548</color>
+    <color name="coffee_green">#FF2E7D32</color>
+</resources>

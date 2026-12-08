@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema kopi (mode terang) -->
+    <style name="Base.Theme._3TIDRicardoLeksiSiregarPraksulCoffeShop" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/coffee_brown</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/coffee_cream</item>
+        <item name="colorOnPrimaryContainer">@color/coffee_dark</item>
+        <item name="colorSecondary">@color/coffee_caramel</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/coffee_background</item>
+    </style>
+
+    <style name="Theme._3TIDRicardoLeksiSiregarPraksulCoffeShop" parent="Base.Theme._3TIDRicardoLeksiSiregarPraksulCoffeShop" />
+</resources>
